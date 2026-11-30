@@ -1,0 +1,221 @@
+.profile-page-main {
+  min-height: 100vh;
+  background-color: #0C2027;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+  color: #F4F0E8;
+}
+
+.profile-page-container {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 72rem;
+}
+
+.profile-brand {
+  margin-bottom: 0.75rem;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  letter-spacing: 0.3em;
+  color: #C7B995;
+}
+
+.profile-page-title {
+  margin-bottom: 2.5rem;
+  font-size: 2.25rem;
+  line-height: 2.5rem;
+}
+
+.profile-layout-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+@media (min-width: 768px) {
+  .profile-layout-grid {
+    grid-template-columns: 260px minmax(0, 1fr);
+  }
+}
+
+.profile-sidebar-col {
+  min-width: 0;
+}
+
+.profile-content-panel {
+  min-width: 0;
+  border-radius: 0.125rem;
+  border: 1px solid #36505A;
+  background-color: #172F38;
+  padding: 1.5rem;
+}
+
+@media (min-width: 640px) {
+  .profile-content-panel {
+    padding: 2rem;
+  }
+}
+
+.profile-section-title {
+  margin-bottom: 0.5rem;
+  font-size: 1.5rem;
+  line-height: 2rem;
+}
+
+.profile-section-subtitle {
+  margin-bottom: 2rem;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  color: #879397;
+}
+
+.profile-stats-grid {
+  margin-bottom: 2rem;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+@media (min-width: 640px) {
+  .profile-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.profile-stat-card {
+  border-radius: 0.125rem;
+  border: 1px solid #36505A;
+  padding: 1.25rem;
+}
+
+.profile-stat-label {
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  color: #879397;
+}
+
+.profile-stat-value {
+  margin-top: 0.5rem;
+  font-size: 1.875rem;
+  line-height: 2.25rem;
+}
+
+.profile-block {
+  margin-bottom: 2rem;
+}
+
+.profile-block-header {
+  margin-bottom: 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.profile-block-title {
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+}
+
+.profile-link-btn {
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  color: #C7B995;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.profile-link-btn:hover {
+  text-decoration: underline;
+}
+
+.profile-orders-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.profile-order-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  border-bottom: 1px solid #36505A;
+  padding-bottom: 1rem;
+}
+
+.profile-order-name {
+  font-weight: 600;
+}
+
+.profile-order-id {
+  margin-top: 0.25rem;
+  font-size: 0.75rem;
+  line-height: 1rem;
+  color: #879397;
+}
+
+.profile-order-meta {
+  text-align: right;
+}
+
+.profile-order-price {
+  font-weight: 600;
+}
+
+.profile-order-status {
+  margin-top: 0.25rem;
+  font-size: 0.75rem;
+  line-height: 1rem;
+  color: #C7B995;
+}
+
+.profile-address-card {
+  border-radius: 0.125rem;
+  border: 1px solid #36505A;
+  padding: 1.25rem;
+}
+
+.profile-address-header {
+  margin-bottom: 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.profile-address-label {
+  font-weight: 600;
+}
+
+.profile-address-badge {
+  border-radius: 9999px;
+  background-color: rgba(199, 185, 149, 0.15);
+  padding-left: 0.75rem;
+  padding-right: 0.75rem;
+  padding-top: 0.25rem;
+  padding-bottom: 0.25rem;
+  font-size: 0.75rem;
+  line-height: 1rem;
+  color: #C7B995;
+}
+
+.profile-address-line {
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}
+
+.profile-address-muted {
+  margin-top: 0.25rem;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  color: #879397;
+}
+
+.profile-address-phone {
+  margin-top: 0.5rem;
+}

@@ -1,0 +1,110 @@
+.admin-header {
+  display: flex;
+  height: 109px;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #36505A;
+  background-color: #172F38;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+@media (min-width: 640px) {
+  .admin-header {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+}
+
+.admin-header-title {
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+  font-weight: 500;
+  color: #F4F0E8;
+}
+
+.admin-header-breadcrumb {
+  margin-top: 0.25rem;
+  font-size: 0.75rem;
+  line-height: 1rem;
+  color: #879397;
+}
+
+.admin-header-right {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.admin-store-indicator {
+  display: none;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.75rem;
+  line-height: 1rem;
+  color: #AAB4B6;
+}
+
+@media (min-width: 640px) {
+  .admin-store-indicator {
+    display: flex;
+  }
+}
+
+.admin-status-dot {
+  height: 0.5rem;
+  width: 0.5rem;
+  border-radius: 9999px;
+  background-color: #22c55e;
+}
+
+.admin-profile-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  border-left: 1px solid #36505A;
+  border-top: none;
+  border-right: none;
+  border-bottom: none;
+  background: transparent;
+  padding-left: 1.25rem;
+  cursor: pointer;
+}
+
+.admin-avatar {
+  display: flex;
+  height: 2.25rem;
+  width: 2.25rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  background-color: rgba(199, 185, 149, 0.15);
+  color: #C7B995;
+}
+
+.admin-profile-info {
+  display: none;
+  text-align: left;
+}
+
+@media (min-width: 640px) {
+  .admin-profile-info {
+    display: block;
+  }
+}
+
+.admin-profile-name {
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  color: #F4F0E8;
+}
+
+.admin-profile-role {
+  font-size: 0.75rem;
+  line-height: 1rem;
+  color: #879397;
+}
+
+.admin-chevron {
+  color: #879397;
+}

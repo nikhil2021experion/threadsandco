@@ -1,0 +1,25 @@
+.admin-shell {
+  display: flex;
+  min-height: 100vh;
+  background-color: #0C2027;
+  color: #F4F0E8;
+}
+
+.admin-main-wrapper {
+  display: flex;
+  min-width: 0;
+  flex: 1;
+  flex-direction: column;
+}
+
+.admin-main-content {
+  flex: 1;
+  overflow-y: auto;
+  padding: 1.5rem;
+}
+
+@media (min-width: 640px) {
+  .admin-main-content {
+    padding: 2rem;
+  }
+}

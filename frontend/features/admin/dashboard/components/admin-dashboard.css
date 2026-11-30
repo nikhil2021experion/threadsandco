@@ -1,0 +1,263 @@
+.admin-dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.admin-dashboard-title {
+  font-size: 1.5rem;
+  line-height: 2rem;
+  font-weight: 500;
+}
+
+.admin-dashboard-subtitle {
+  margin-top: 0.5rem;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  color: #879397;
+}
+
+.admin-stats-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+@media (min-width: 640px) {
+  .admin-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1280px) {
+  .admin-stats-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.admin-stat-card {
+  border-radius: 0.125rem;
+  border: 1px solid #36505A;
+  background-color: #172F38;
+  padding: 1.25rem;
+}
+
+.admin-stat-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.admin-stat-title {
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  color: #AAB4B6;
+}
+
+.admin-stat-icon-wrap {
+  border-radius: 0.125rem;
+  background-color: rgba(199, 185, 149, 0.1);
+  padding: 0.5rem;
+  color: #C7B995;
+}
+
+.admin-stat-value {
+  margin-top: 1.25rem;
+  font-size: 1.5rem;
+  line-height: 2rem;
+  font-weight: 600;
+}
+
+.admin-stat-footer {
+  margin-top: 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.75rem;
+  line-height: 1rem;
+}
+
+.admin-trend-up {
+  color: #34d399;
+}
+
+.admin-trend-down {
+  color: #fbbf24;
+}
+
+.admin-stat-desc {
+  color: #879397;
+}
+
+.admin-panels-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+@media (min-width: 1280px) {
+  .admin-panels-grid {
+    grid-template-columns: 1.6fr 1fr;
+  }
+}
+
+.admin-panel {
+  border-radius: 0.125rem;
+  border: 1px solid #36505A;
+  background-color: #172F38;
+}
+
+.admin-orders-panel {
+  overflow: hidden;
+}
+
+.admin-panel-header {
+  border-bottom: 1px solid #36505A;
+  padding: 1.25rem;
+}
+
+.admin-orders-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.admin-panel-title {
+  font-size: 1.125rem;
+  line-height: 1.75rem;
+  font-weight: 500;
+}
+
+.admin-panel-subtitle {
+  margin-top: 0.25rem;
+  font-size: 0.75rem;
+  line-height: 1rem;
+  color: #879397;
+}
+
+.admin-action-link {
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  color: #C7B995;
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+.admin-action-link:hover {
+  text-decoration: underline;
+}
+
+.admin-table-wrap {
+  overflow-x: auto;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}
+
+.admin-table-head {
+  background-color: #10272F;
+  font-size: 0.75rem;
+  line-height: 1rem;
+  color: #879397;
+}
+
+.admin-th {
+  padding: 1rem 1.25rem;
+  font-weight: 500;
+}
+
+.admin-tr {
+  border-top: 1px solid #36505A;
+}
+
+.admin-td {
+  white-space: nowrap;
+  padding: 1rem 1.25rem;
+}
+
+.admin-order-id {
+  color: #C7B995;
+}
+
+.admin-order-product {
+  margin-top: 0.25rem;
+  font-size: 0.75rem;
+  line-height: 1rem;
+  color: #879397;
+}
+
+.admin-status-badge {
+  border-radius: 9999px;
+  padding: 0.25rem 0.625rem;
+  font-size: 0.75rem;
+  line-height: 1rem;
+}
+
+.admin-badge-delivered {
+  background-color: rgba(16, 185, 129, 0.1);
+  color: #34d399;
+}
+
+.admin-badge-shipped {
+  background-color: rgba(59, 130, 246, 0.1);
+  color: #60a5fa;
+}
+
+.admin-badge-processing {
+  background-color: rgba(245, 158, 11, 0.1);
+  color: #fbbf24;
+}
+
+.admin-stock-list > * + * {
+  border-top: 1px solid #36505A;
+}
+
+.admin-stock-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 1rem;
+}
+
+.admin-stock-info {
+  min-width: 0;
+}
+
+.admin-stock-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: 500;
+}
+
+.admin-stock-variant {
+  margin-top: 0.25rem;
+  font-size: 0.75rem;
+  line-height: 1rem;
+  color: #879397;
+}
+
+.admin-stock-badge {
+  white-space: nowrap;
+  border-radius: 9999px;
+  background-color: rgba(245, 158, 11, 0.1);
+  padding: 0.25rem 0.75rem;
+  font-size: 0.75rem;
+  line-height: 1rem;
+  color: #fbbf24;
+}
+
+.admin-panel-footer {
+  border-top: 1px solid #36505A;
+  padding: 1rem;
+}
